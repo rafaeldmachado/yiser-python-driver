@@ -79,4 +79,4 @@ Issues and pull requests are welcome! If you add support for a new device patter
 This tool posts local input events. Only run trusted code, and remove Accessibility permission when not needed.
 
 ## License
-Choose and add a license file before publishing (e.g., MIT or Apache‑2.0) to ensure others know how they may use and contribute to the project.
+MIT License. See the `LICENSE` file for details.
