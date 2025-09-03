@@ -1,0 +1,15 @@
+# Python cache and OS junk
+__pycache__/
+*.pyc
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
+# Local IDE/editor settings
+.vscode/
+.idea/
+
+# Ignore this doc locally (generated for contributors)
+AGENTS.md
